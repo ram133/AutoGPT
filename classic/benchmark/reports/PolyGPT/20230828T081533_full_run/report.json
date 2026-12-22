@@ -741,7 +741,7 @@
                         "success": true,
                         "attempted": true,
                         "success_%": 20.0,
-                        "cost": 0.21239999999999998,
+                        "cost": 0.25099999999999998,
                         "run_time": "61.191 seconds"
                     },
                     "reached_cutoff": true

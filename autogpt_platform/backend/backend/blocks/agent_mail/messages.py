@@ -197,7 +197,7 @@ class AgentMailListMessagesBlock(Block):
 
     def __init__(self):
         super().__init__(
-            id="721234df-c7a2-4927-b205-744badbd5844",
+            id="725094df-c7a2-4927-b205-744badbd5844",
             description="List messages in an AgentMail inbox. Filter by labels to find unread, campaign-tagged, or categorized messages.",
             categories={BlockCategory.COMMUNICATION},
             input_schema=self.Input,

@@ -19205,7 +19205,7 @@ interactions:
       x-ratelimit-remaining-requests:
       - '199'
       x-ratelimit-remaining-tokens:
-      - '12123'
+      - '12509'
       x-ratelimit-reset-requests:
       - 300ms
       x-ratelimit-reset-tokens:
